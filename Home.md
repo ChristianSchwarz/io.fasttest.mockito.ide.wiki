@@ -5,7 +5,7 @@
 * http://checkstyle.sourceforge.net/writingchecks.html
 
 ## Eclipse
-*
+* http://www.eclipse.org/jdt/ui/astview/
 *
 
 
