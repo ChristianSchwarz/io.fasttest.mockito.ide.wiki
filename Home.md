@@ -2,7 +2,12 @@
 # AST parsing
 ## CheckStyle
 * http://sevntu-checkstyle.github.io/checkstyle-ast-eclipse-viewer/update-site
-* 
+* http://checkstyle.sourceforge.net/writingchecks.html
+
+## Eclipse
+*
+*
+
 
 ### IDEA
 * Psi/AST overview for Languages - http://confluence.jetbrains.com/display/IDEADEV/Developing+Custom+Language+Plugins+for+IntelliJ+IDEA
