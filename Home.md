@@ -6,7 +6,7 @@
 
 ## Eclipse
 * http://www.eclipse.org/jdt/ui/astview/
-*
+* http://help.eclipse.org/kepler/index.jsp?topic=/org.eclipse.jdt.doc.isv/guide/jdt_int_model.htm
 
 
 ### IDEA
